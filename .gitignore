@@ -1,0 +1,24 @@
+# Data — huge, and not yours to redistribute
+*.csv
+*.zip
+notebooks/train_*.csv
+notebooks/test_*.csv
+notebooks/sample_submission.csv
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Java / Maven
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Drafts — don't publish outline
+medium_post_outline.md
